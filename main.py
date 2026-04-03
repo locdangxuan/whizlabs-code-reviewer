@@ -2,4 +2,4 @@ def divide(a, b):
     return a / b
 
 if __name__ == "__main__":
-    print("Addition result: ", divide(8, 2))
+    print("Addition result: ", subtract(8, 2))
